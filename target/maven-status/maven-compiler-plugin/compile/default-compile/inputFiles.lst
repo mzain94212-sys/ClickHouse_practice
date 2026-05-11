@@ -1,0 +1,6 @@
+/home/zain/clickhouse-earthquake-monitor/clickhouse-earthquake-monitor/src/main/java/com/clickhouse/Main.java
+/home/zain/clickhouse-earthquake-monitor/clickhouse-earthquake-monitor/src/main/java/com/clickhouse/service/ClickHouseService.java
+/home/zain/clickhouse-earthquake-monitor/clickhouse-earthquake-monitor/src/main/java/com/clickhouse/config/ClickHouseConfig.java
+/home/zain/clickhouse-earthquake-monitor/clickhouse-earthquake-monitor/src/main/java/com/clickhouse/model/Earthquake.java
+/home/zain/clickhouse-earthquake-monitor/clickhouse-earthquake-monitor/src/main/java/com/clickhouse/service/ApiService.java
+/home/zain/clickhouse-earthquake-monitor/clickhouse-earthquake-monitor/src/main/java/com/clickhouse/service/JsonParserService.java

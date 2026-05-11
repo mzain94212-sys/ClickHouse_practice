@@ -1,0 +1,6 @@
+com/clickhouse/service/ClickHouseService.class
+com/clickhouse/service/JsonParserService.class
+com/clickhouse/config/ClickHouseConfig.class
+com/clickhouse/model/Earthquake.class
+com/clickhouse/service/ApiService.class
+com/clickhouse/Main.class
